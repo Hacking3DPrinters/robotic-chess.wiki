@@ -6,7 +6,7 @@ A low-level module letting you write gcode from python.
 
 These functions take Python functions to write gcode.
 
-_class_ gcode.**Parser**
+### _class_ gcode.**Parser**
 
 An object representing one .gcode file.
 
